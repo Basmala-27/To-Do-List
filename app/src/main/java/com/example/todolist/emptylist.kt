@@ -31,7 +31,7 @@ class emptylist : AppCompatActivity() {
                 Toast.makeText(this, "Can't add empty task", Toast.LENGTH_SHORT).show()
             } else {
 
-                Toast.makeText(this, "add task", Toast.LENGTH_SHORT).show()
+                Toast.makeText(this, "task added", Toast.LENGTH_SHORT).show()
 
                 val intent = Intent(this, MainActivity::class.java)
                 val bundle = Bundle().apply {
